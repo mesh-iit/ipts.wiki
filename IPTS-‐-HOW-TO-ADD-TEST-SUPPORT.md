@@ -7,7 +7,7 @@
 ### 2.1 Software Requirements
 - PC with `Windows 10` or higher
 - `Visual Studio 2019` or higher
-- `MS .NET Framework` ver. 4.7.2
+- `MS .NET Framework` ver. `4.7.2`
 - [Inno Setup](https://jrsoftware.org/isinfo.php) Windows installer
 - [ESD CAN/USB SDK](https://esd.eu/en/products/can-usb-2)
 - [IPTS](https://github.com/icub-tech-iit/ipts) test suite repository
