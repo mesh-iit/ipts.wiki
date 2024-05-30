@@ -14,7 +14,7 @@ Here is described how to modify the `XML` configuration file for `ETS` test suit
 ### 3.1 Modifying the XML
 In the [electronics-legacy](https://github.com/icub-tech-iit/electronics-legacy) repository go to the `2FOC` board install package [folder](https://github.com/icub-tech-iit/electronics-legacy/tree/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src)
 
-The test is splitted in 2 phases, the first is for the board with the only SMD components solderd and its XML configuration file is [default.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/default.xml), the second phase is made after `THT` components soldering and its XML file is called [fase2.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/fase2.xml).
+The test is split in 2 phases, the first is for the board with the only SMD components solderd and its XML configuration file is [default.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/default.xml), the second phase is made after `THT` components soldering and its XML file is called [fase2.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/fase2.xml).
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-folder.png">
 
@@ -29,7 +29,7 @@ If you need to add or remove any file you must edit the [NSIS script](https://gi
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-nsis.png">
 
-Add/remove the files needed to in the section in the file list : 
+Add/remove the files needed in the section in the file list : 
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-files.png">
 
@@ -38,12 +38,12 @@ To generate the new installer, open `NSIS` and click on `Compile NSI scripts`
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-compile.png">
 
-It opens the `NSIS` GUI, do `File -> Load Script...` and browse to the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/installer.nsi) file:
+It opens the `NSIS` GUI, then `File -> Load Script...` and browse for the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/installer.nsi) file:
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-load.png">
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-nsi-installer.png">
 
-The script will be atumatically compiled, check for successfull operation : 
+The script will be automatically compiled, then check for successful operation : 
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-check-compilation.png">
 
@@ -72,7 +72,7 @@ If you need to add or remove any file you must edit the [NSIS script](https://gi
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-nsis.png">
 
-Add/remove the files needed to in the section in the file list : 
+Add/remove the files needed in the section in the file list : 
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-files.png">
 
@@ -81,12 +81,12 @@ To generate the new installer, open `NSIS` and click on `Compile NSI scripts`
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-compile.png">
 
-It opens the `NSIS` GUI, do `File -> Load Script...` and browse to the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2012_01_EMS4/sw/PC%20application/installer.nsi) file:
+It opens the `NSIS` GUI, then `File -> Load Script...` and browse for the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2012_01_EMS4/sw/PC%20application/installer.nsi) file:
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-load.png">
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-nsi-installer.png">
 
-The script will be atumatically compiled, check for successfull operation : 
+The script will be automatically compiled, then check for successful operation : 
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-check-compilation.png">
 
@@ -101,11 +101,11 @@ In order to produce a new `GitHub` release of `ETS` both for `2FOC` and `EMS4` b
 
 <img src ="../img/ipts/ipts-releases.png" px >
 
-Serach the last `ETS` release available to know which tag have to be created
+Search the last `ETS` release available to know which tag has to be created
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ets-release.png" px >
 
-In this case the new release will be `1.0.4`
+In this case, the new release will be `1.0.4`
 
 #### 5.2 Click on `Draft a new release`
 
@@ -125,5 +125,4 @@ In this case the new release will be `1.0.4`
 
 <img src ="../img/ipts/tag-release.png" px >
 
-!!!info
-    The link to the new release should be provided to the supplier who will test the new boards
+:info The link to the new release should be provided to the supplier who will test the new boards
