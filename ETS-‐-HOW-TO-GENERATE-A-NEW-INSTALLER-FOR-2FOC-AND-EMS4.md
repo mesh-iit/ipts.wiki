@@ -84,7 +84,7 @@ To generate the new installer, open `NSIS` and click on `Compile NSI scripts`
 It opens the `NSIS` GUI, then `File -> Load Script...` and browse for the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2012_01_EMS4/sw/PC%20application/installer.nsi) file:
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-load.png">
-<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-nsi-installer.png">
+<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-nsis-installer.png">
 
 The script will be automatically compiled, then check for successful operation : 
 
@@ -95,11 +95,11 @@ The new installer is located here :
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ems-setup.png">
 
 ## 5 Produce a new ETS release
-In order to produce a new `GitHub` release of `ETS` both for `2FOC` and `EMS4` boards : 
+To produce a new `GitHub` release of `ETS` both for `2FOC` and `EMS4` boards : 
 
 #### 5.1 Go to the [Releases](https://github.com/icub-tech-iit/ipts/releases) section of the repo
 
-<img src ="../img/ipts/ipts-releases.png >
+<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ipts/ipts-releases.png >
 
 Search the last `ETS` release available to know which tag has to be created
 
@@ -109,7 +109,7 @@ In this case, the new release will be `1.0.4`
 
 #### 5.2 Click on `Draft a new release`
 
-<img src ="../img/ipts/new-release.png">
+<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ipts/new-release.png">
 
 #### 5.3 Fill in the Release title and body following the previous formats
 
@@ -123,6 +123,6 @@ In this case, the new release will be `1.0.4`
 
 #### 5.5 Tag the new release
 
-<img src ="../img/ipts/tag-release.png">
+<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ipts/tag-release.png">
 
-:info The link to the new release should be provided to the supplier who will test the new boards
+ℹ️  The link to the new release should be provided to the supplier who will test the new boards
