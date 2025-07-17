@@ -1,31 +1,32 @@
 ## 1 Document Scope
 
-ℹ️ This document explains how to generate new [ETS](https://github.com/icub-tech-iit/electronics-legacy/tree/master/projects/proposal/P2011_14_ETS) installers for `2FOC` and `EMS4` boards
+ℹ️ This document explains how to generate new **ETS** installers for `2FOC` and `EMS4` boards
 
 ## 2 Requirements
 
 - PC with Windows 10 or higher
 - [NSIS](https://nsis.sourceforge.io/Download) Windows installer
-- [electronics-legacy](https://github.com/icub-tech-iit/electronics-legacy) repository
+- [ets-test-suite](https://github.com/icub-tech-iit/ipts/tree/master/ets-2foc-test-suite) subfolder in ipts repository
 
 ## 3 2FOC 
 Here is described how to modify the `XML` configuration file for `ETS` test suite (i.e. add/remove/modify a test) and generate the new installer.
 
 ### 3.1 Modifying the XML
-In the [electronics-legacy](https://github.com/icub-tech-iit/electronics-legacy) repository go to the `2FOC` board install package [folder](https://github.com/icub-tech-iit/electronics-legacy/tree/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src)
+In the [ets-test-suite](https://github.com/icub-tech-iit/ipts/tree/master/ets-2foc-test-suite) subfolder go to the `ets-2foc-test-suite` and install package [folder](https://github.com/icub-tech-iit/ipts/tree/master/ets-2foc-test-suite/test/InstallPackage/src)
 
-The test is split in 2 phases, the first is for the board with the only SMD components solderd and its XML configuration file is [default.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/default.xml), the second phase is made after `THT` components soldering and its XML file is called [fase2.xml](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/fase2.xml).
+The test is split in 2 phases, the first is for the board with the only SMD components soldered and its XML configuration file is [fase1.xml](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/fase1.xml), the second phase is made after `THT` components soldering and its XML file is called [fase2.xml](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/fase2.xml).
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-folder.png">
 
+<!-- TODO: need to update link  -->
 Edit the `XML` file as per need, a documentation is provided [here](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/proposal/P2011_14_ETS/docs/TechnicalSpecification/SC2011_EDL_ETS_0000.docx).
 
-ℹ️ The tests which will be executed are inside the [sequence](https://github.com/icub-tech-iit/electronics-legacy/blob/2bed517b67a4eb9db1de543123e6fd65a4f962ee/projects/boards/P2009_05_2FOC/test/InstallPackage/src/default.xml#L64) XML tag
+ℹ️ The tests which will be executed are inside the [sequence](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/fase1.xml#L64) XML tag
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-sequence.png">
 
 ### 3.2 Adding/Removing files
-If you need to add or remove any file you must edit the [NSIS script](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/installer.nsi) with a text editor (recommended [VS code](https://code.visualstudio.com/) + [NSIS extension](https://marketplace.visualstudio.com/items?itemName=idleberg.nsis)) in the [Section "2FOC TEST sw (required)"](https://github.com/icub-tech-iit/electronics-legacy/blob/2bed517b67a4eb9db1de543123e6fd65a4f962ee/projects/boards/P2009_05_2FOC/test/InstallPackage/src/installer.nsi#L110) section: 
+If you need to add or remove any file you must edit the [NSIS script](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/installer.nsi) with a text editor (recommended [VS code](https://code.visualstudio.com/) + [NSIS extension](https://marketplace.visualstudio.com/items?itemName=idleberg.nsis)) in the [Section "2FOC TEST sw (required)"](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/installer.nsi#L115) section: 
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-nsis.png">
 
@@ -38,7 +39,7 @@ To generate the new installer, open `NSIS` and click on `Compile NSI scripts`
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-compile.png">
 
-It opens the `NSIS` GUI, then `File -> Load Script...` and browse for the [installer.nsi](https://github.com/icub-tech-iit/electronics-legacy/blob/master/projects/boards/P2009_05_2FOC/test/InstallPackage/src/installer.nsi) file:
+It opens the `NSIS` GUI, then `File -> Load Script...` and browse for the [installer.nsi](https://github.com/icub-tech-iit/ipts/blob/master/ets-2foc-test-suite/test/InstallPackage/src/installer.nsi) file:
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-load.png">
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/2foc-nsi-installer.png">
@@ -105,7 +106,7 @@ Search the last `ETS` release available to know which tag has to be created
 
 <img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ets/ets-release.png" px >
 
-In this case, the new release will be `1.0.4`
+In this case, the new release will be `2.0.0`
 
 #### 5.2 Click on `Draft a new release`
 
