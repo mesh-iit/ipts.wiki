@@ -100,7 +100,7 @@ To produce a new `GitHub` release of `ETS` both for `2FOC` and `EMS4` boards :
 
 #### 5.1 Go to the [Releases](https://github.com/icub-tech-iit/ipts/releases) section of the repo
 
-<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ipts/ipts-releases.png >
+<img src ="https://github.com/icub-tech-iit/ipts/blob/master/assets/wiki/ipts/ipts-releases.png px >
 
 Search the last `ETS` release available to know which tag has to be created
 
